@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Olivia Rhye",
+    "username": "@olivia",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 2,
+    "name": "Phoenix Baker",
+    "username": "@phoenix",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Doimiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 3,
+    "name": "Lana Steiner",
+    "username": "@lana",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Tashkilot",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 4,
+    "name": "Demi Wilkinson",
+    "username": "@demi",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Ulgurji mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 5,
+    "name": "Candice Wu",
+    "username": "@candice",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 6,
+    "name": "Natali Craig",
+    "username": "@natali",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 7,
+    "name": "Drew Cano",
+    "username": "@drew",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 8,
+    "name": "Orlando Diggs",
+    "username": "@orlando",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 9,
+    "name": "Andi Lane",
+    "username": "@andi",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  },
+  {
+    "id": 10,
+    "name": "Kate Morrison",
+    "username": "@kate",
+    "phone": "+998 99 123 45 67",
+    "sales": "1234567 so'm",
+    "balance": "1234567 so'm",
+    "type": "Oddiy mijoz",
+    "owner": "Do'sov Valijon",
+    "time": "00.00.0000"
+  }
+]
